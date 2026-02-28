@@ -1,0 +1,12 @@
+.projects {
+    padding: 60px;
+    text-align: center;
+}
+
+.card {
+    background: #f1f5f9;
+    padding: 20px;
+    margin: 20px auto;
+    width: 300px;
+    border-radius: 10px;
+}

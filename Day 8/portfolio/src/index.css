@@ -1,0 +1,92 @@
+/* ===== CSS RESET ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ===== ROOT VARIABLES ===== */
+
+:root {
+    --primary: #2563eb;
+    --dark: #0f172a;
+    --light: #f8fafc;
+    --text: #1e293b;
+}
+
+
+/* ===== BODY ===== */
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--light);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+
+/* ===== LINKS ===== */
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* ===== LIST ===== */
+
+ul {
+    list-style: none;
+}
+
+
+/* ===== IMAGES ===== */
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* ===== CONTAINER ===== */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* ===== SECTION SPACING ===== */
+
+section {
+    padding: 80px 0;
+}
+
+
+/* ===== HEADINGS ===== */
+
+h1,
+h2,
+h3 {
+    font-weight: 600;
+    color: var(--dark);
+}
+
+
+/* ===== BUTTON BASE ===== */
+
+button {
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+
+/* ===== SMOOTH SCROLL ===== */
+
+html {
+    scroll-behavior: smooth;
+}

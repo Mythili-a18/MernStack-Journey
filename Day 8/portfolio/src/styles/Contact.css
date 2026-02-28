@@ -1,0 +1,30 @@
+import {
+    useState
+}
+
+from "react";
+function Contact() {
+    const [msg,
+    setMsg]=useState("");
+    const handleClick=()=> {
+        setMsg("Thanks for reaching out! I will contact you soon.");
+    }
+    ;
+    return ( <section id="contact" style= {
+        {
+            padding: "60px", textAlign: "center"
+        }
+    }
+    > <h2>Contact</h2> <p>Email: amythili18042005@email.com</p> <p>Phone: 7708737161</p> <button onClick= {
+        handleClick
+    }
+    >Send Message</button> <p> {
+        msg
+    }
+    </p> </section>);
+}
+
+export default Contact;
+
+}
+export default Contact;
